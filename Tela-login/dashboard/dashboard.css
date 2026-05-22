@@ -146,9 +146,14 @@ hr {
     font-weight:bold
 }
 .total2{
+    display: flex;
+    justify-content: space-around;
     background-color: rebeccapurple;
     width: 18px;
     height: 18vh;
     color: wheat;
     gap: 1vw;
+    align-items: center;
+    border-radius: 8px;
+    justify-content: center;
 }
