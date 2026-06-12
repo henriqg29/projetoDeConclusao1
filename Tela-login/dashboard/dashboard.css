@@ -309,3 +309,42 @@ hr {
     cursor: pointer;
     color: #aaa;
 }
+.final{
+    margin-top: 30px;
+    background: #2c1367;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.final{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.estrela{
+    width: 70px;
+    height: 70px;
+    border-radius: 20px;
+    background: #421b8d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    color: white;
+}
+.texto{
+    color: #fcfcfc;
+}
+.bottom{
+    background: linear-gradient(to right, #6d28ff, #421b8d);
+    border: none;
+    color: white;
+    padding: 18px 40px;
+    border-radius: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    justify-content: right;
+}
